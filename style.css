@@ -1,0 +1,15 @@
+body {
+    font-family: Arial,  sans-serif; /* Familia de fuentes */
+    font-size: 11px; /* El tamaño de la fuente principal en el tag <p></p> */
+    background-color: #f0f0f0; /* El color del fondo de la página web */
+    color: #333333; /* El color del texto*/ 
+}
+
+@keyframes color-change {
+  0%   { color: rgb(89, 89, 177); }
+  50%  { color: rgb(38, 23, 146); }
+  100% { color: rgb(131, 7, 131); }
+}
+h1 {
+  animation: color-change 3s infinite;
+}
